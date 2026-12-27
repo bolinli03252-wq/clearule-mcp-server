@@ -1,0 +1,21 @@
+{
+  "name": "clearule-mcp-server",
+  "version": "1.0.0",
+  "description": "Remote MCP server for 340+ verified U.S. Customs (CBP) CROSS .gov rulings, 19 U.S.C. statutory deadlines, and IRS Form 5472 compliance.",
+  "homepage": "https://clearules.com/en/integrations/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bolinli03252-wq/clearule-mcp-server.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "customs",
+    "cbp",
+    "legal-tech",
+    "form-5472",
+    "clearule"
+  ],
+  "license": "MIT"
+}

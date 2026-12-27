@@ -1,0 +1,17 @@
+{
+  "name": "com.clearules/clearule-mcp-server",
+  "description": "Search 340+ verified U.S. Customs (CBP) CROSS .gov rulings, statutory 19 U.S.C. deadlines & IRS Form 5472 rules.",
+  "repository": {
+    "url": "https://github.com/bolinli03252-wq/clearule-mcp-server",
+    "source": "github"
+  },
+  "version_detail": {
+    "version": "1.0.0"
+  },
+  "remotes": [
+    {
+      "transport_type": "streamable-http",
+      "url": "https://clearules.com/mcp"
+    }
+  ]
+}
