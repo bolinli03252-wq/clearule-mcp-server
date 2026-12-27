@@ -7,6 +7,8 @@ Zero-authentication remote Model Context Protocol (MCP) server for **340+ verifi
 - **Open CBP CROSS `.gov` Rulings Database**: [https://clearules.com/en/database/cbp-cross-rulings/](https://clearules.com/en/database/cbp-cross-rulings/)
 - **CC0 Cross-Border Legal Templates**: [https://clearules.com/en/templates/](https://clearules.com/en/templates/)
 - **Machine-Readable Corpus**: [https://clearules.com/llms.txt](https://clearules.com/llms.txt) | [Server Card](https://clearules.com/.well-known/mcp/server-card.json)
+- **7-Pillar AI-Native Legal Comparison & Client FAQ (Clearule vs. General Legal / Crosby / BigLaw · EN/中文)**: [docs/clearule-7-pillar-ai-legal-comparison-faq.md](./docs/clearule-7-pillar-ai-legal-comparison-faq.md)
+- **7-Pillar Upfront Flat-Fee Selection Guide (`$650+` · EN/中文)**: [docs/7-pillar-flat-fee-selection-guide.md](./docs/7-pillar-flat-fee-selection-guide.md)
 
 ## Quick Connect (Claude Desktop / Cursor / Windsurf / VS Code)
 
